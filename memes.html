@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сумерки · Мемы | Фан-страница</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* небольшие дополнения для мемов */
+        .memes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .meme-card {
+            background: rgba(5, 13, 16, 0.7);
+            backdrop-filter: blur(8px);
+            border-radius: 28px;
+            padding: 1.2rem;
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid #53a5bd;
+        }
+        .meme-card:hover {
+            transform: translateY(-5px);
+            border-color: #53a5bd;
+            box-shadow: 0 10px 25px rgba(83, 165, 189, 0.3);
+        }
+        .meme-image {
+            background: linear-gradient(135deg, #174964, #0b588c);
+            border-radius: 20px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            font-size: 5rem;
+            min-height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .meme-text {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #53a5bd;
+            margin: 0.5rem 0;
+        }
+        .meme-desc {
+            font-size: 0.85rem;
+            color: #e0f0f5;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="logo-area">
+            <div class="logo-icon">🍎😂</div>
+            <div class="logo-text">
+                <h1>TWILIGHT MEMES</h1>
+                <p>культовые моменты · вечный смех</p>
+            </div>
+        </div>
+        <div class="nav">
+            <a href="index.html">Главная</a>
+            <a href="memes.html" class="active">Мемы</a>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin: 1rem 0 2rem;">
+        <h2 style="font-size: 2rem; color: #53a5bd;">😭 Интернет навсегда запомнил эти моменты</h2>
+        <p style="color: #e0f0f5;">15 лет спустя — мемы всё ещё живут в наших сердцах</p>
+    </div>
+
+    <div class="memes-grid">
+        <div class="meme-card">
+            <div class="meme-image">
+                <img src="images/mem1.jpg" alt="mem1" style="width: 100%; border-radius: 20px;">
+            </div>
+        </div>
+
+        <div class="meme-card">
+            <div class="meme-image"><img src="images/mem2.jpg" alt="Мем 2" style="width: 100%; border-radius: 20px;"></div>
+        </div>
+
+        <div class="meme-card">
+            <div class="meme-image">
+                <img src="images/mem3.jpg" alt="Мем 3" style="width: 100%; border-radius: 20px;">
+            </div>
+        </div>
+        <div class="meme-card">
+            <div class="meme-image">
+                 <img src="images/mem4.jpg" alt="Мем 4" style="width: 100%; border-radius: 20px;">
+            </div>
+        </div>
+        <div class="meme-card">
+            <div class="meme-image">
+                <img src="images/mem5.jpg" alt="Мем 5" style="width: 100%; border-radius: 20px;">
+            </div>
+        </div>
+
+        <div class="meme-card">
+            <div class="meme-image">
+                <img src="images/mem6.jpg" alt="Мем 6" style="width: 100%; border-radius: 20px;">
+            </div>
+        </div>
+    </div>
+
+    <div style="background: rgba(5, 13, 16, 0.8); border-radius: 40px; padding: 2rem; margin: 2rem 0; text-align: center; border: 1px solid #53a5bd;">
+        <div style="font-size: 1.3rem; font-style: italic; color: #53a5bd;">
+            ❝ Сумерки — это не просто сага, это культурное наследие и бесконечный источник мемов ❞
+        </div>
+        <div style="margin-top: 0.8rem; color: #e0f0f5;">— Фандом, 2026</div>
+    </div>
+
+    <div class="books-grid" style="margin-top: 2rem;">
+        <div class="book-card">
+            <h3>📱 #TwilightTok</h3>
+            <p>В тиктоке сага пережила второе рождение: эстетика 2000-х, мэшапы, цитаты и мемы набирают миллионы просмотров.</p>
+        </div>
+        <div class="book-card">
+            <h3>🍿 Самый обсуждаемый момент</h3>
+            <p>Рождение Ренесми и битва с Вольтури — даже спустя годы вызывают споры. А мемы про "хрустальную куклу" стали легендарными.</p>
+        </div>
+        <div class="book-card">
+            <h3>🎭 Роберт Паттинсон</h3>
+            <p>Актер сам шутит о саге: "Я выглядел так, будто всё время был под кайфом". Эти интервью стали отдельным мемным явлением.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>🍎 Мемы сделаны с любовью к саге | Замените эмодзи на реальные фото мемов!</p>
+        <p>🌊 #TwilightMemes #TeamJacob #TeamEdward #БесконечныеСумерки 🌊</p>
+    </footer>
+</div>
+
+<a href="#" class="scroll-top">↑ Наверх</a>
+
+<script>
+    document.querySelector('.scroll-top')?.addEventListener('click', (e) => {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+</script>
+</body>
+</html>

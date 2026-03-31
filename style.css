@@ -1,0 +1,420 @@
+/* style.css - Twilight Saga в тёмно-синей гамме */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #050d10 0%, #174964 50%, #0b588c 100%);
+    font-family: 'Segoe UI', 'Poppins', 'Roboto', system-ui, sans-serif;
+    color: #e0f0f5;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* декоративный узор */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.05"><path fill="none" stroke="%2353a5bd" stroke-width="0.8" d="M30 30 L70 30 M50 10 L50 70 M20 50 L80 50"/><circle cx="50" cy="50" r="12" stroke="%2353a5bd" fill="none"/></svg>');
+    background-repeat: repeat;
+    background-size: 50px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 3rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* шапка */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 1rem 2rem;
+    background: rgba(5, 13, 16, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 60px;
+    margin-bottom: 2rem;
+    border: 1px solid #53a5bd;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-icon {
+    font-size: 2.8rem;
+    filter: drop-shadow(0 0 8px #53a5bd);
+}
+
+.logo-text h1 {
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #53a5bd, #15607d);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-transform: uppercase;
+}
+
+.logo-text p {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: #53a5bd;
+}
+
+/* навигация */
+.nav {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: #e0f0f5;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1.2rem;
+    border-radius: 40px;
+    transition: 0.3s;
+    font-size: 1.1rem;
+}
+
+.nav a:hover, .nav a.active {
+    background: #53a5bd;
+    color: #050d10;
+    box-shadow: 0 0 15px #53a5bd;
+}
+
+/* секции */
+.section-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 2rem 0 1.5rem;
+    padding-left: 1rem;
+    border-left: 5px solid #53a5bd;
+    color: #53a5bd;
+}
+
+/* карточки книг */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.8rem;
+    margin: 1.5rem 0;
+}
+
+.book-card {
+    background: rgba(23, 73, 100, 0.6);
+    backdrop-filter: blur(8px);
+    border-radius: 24px;
+    padding: 1.5rem;
+    border: 1px solid #53a5bd;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    border-color: #53a5bd;
+    box-shadow: 0 10px 25px rgba(83, 165, 189, 0.3);
+    background: rgba(21, 96, 125, 0.8);
+}
+
+.book-card h3 {
+    font-size: 1.5rem;
+    color: #53a5bd;
+    margin-bottom: 0.5rem;
+}
+
+.book-year {
+    font-size: 0.8rem;
+    color: #53a5bd;
+    margin-bottom: 0.8rem;
+    opacity: 0.9;
+}
+
+/* герои */
+.heroes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.hero-card {
+    background: rgba(5, 13, 16, 0.7);
+    backdrop-filter: blur(5px);
+    border-radius: 28px;
+    padding: 1.5rem;
+    text-align: center;
+    border: 1px solid #53a5bd;
+    transition: all 0.3s;
+}
+
+.hero-card:hover {
+    transform: translateY(-5px);
+    border-color: #53a5bd;
+    box-shadow: 0 8px 20px rgba(83, 165, 189, 0.3);
+}
+
+.hero-image {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #15607d, #53a5bd);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.hero-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #53a5bd;
+    margin: 0.5rem 0;
+}
+
+.hero-quote {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #e0f0f5;
+    border-top: 1px solid #53a5bd;
+    padding-top: 0.8rem;
+    margin-top: 0.8rem;
+}
+
+/* аудиоплеер */
+.soundtrack {
+    background: rgba(5, 13, 16, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 60px;
+    padding: 1rem 2rem;
+    margin: 2rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border: 1px solid #53a5bd;
+}
+
+.soundtrack-info {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.soundtrack-info span {
+    font-size: 1.5rem;
+}
+
+audio {
+    background: #174964;
+    border-radius: 40px;
+    height: 40px;
+    filter: brightness(0.9);
+}
+
+/* интерактивная игра */
+.game-container {
+    background: linear-gradient(135deg, rgba(5, 13, 16, 0.9), rgba(23, 73, 100, 0.8));
+    backdrop-filter: blur(10px);
+    border-radius: 40px;
+    padding: 2rem;
+    margin: 2.5rem 0;
+    border: 2px solid #53a5bd;
+    text-align: center;
+}
+
+.game-title {
+    font-size: 1.8rem;
+    color: #53a5bd;
+    margin-bottom: 1rem;
+}
+
+.character-display {
+    background: rgba(5, 13, 16, 0.6);
+    border-radius: 30px;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    display: inline-block;
+    width: 100%;
+    max-width: 400px;
+}
+
+.character-display-img {
+    font-size: 5rem;
+    margin-bottom: 0.5rem;
+}
+
+.character-display-name {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #53a5bd;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.option-btn {
+    background: #174964;
+    border: 2px solid #53a5bd;
+    color: #e0f0f5;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.option-btn:hover {
+    background: #53a5bd;
+    color: #050d10;
+    transform: scale(1.05);
+}
+
+.game-feedback {
+    font-size: 1.1rem;
+    margin: 1rem 0;
+    min-height: 60px;
+    font-weight: bold;
+}
+
+.game-score {
+    font-size: 1rem;
+    color: #53a5bd;
+    margin-top: 1rem;
+}
+
+.next-btn {
+    background: #53a5bd;
+    color: #050d10;
+    border: none;
+    padding: 0.7rem 2rem;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 1rem;
+}
+
+.next-btn:hover {
+    transform: scale(1.05);
+    background: #15607d;
+    color: white;
+}
+
+/* таблица */
+.media-table {
+    overflow-x: auto;
+    background: rgba(5, 13, 16, 0.6);
+    border-radius: 24px;
+    margin: 1rem 0;
+    backdrop-filter: blur(5px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #53a5bd;
+}
+
+th {
+    background: #174964;
+    color: #53a5bd;
+    font-weight: 600;
+}
+
+/* кнопка наверх */
+.scroll-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 1.5rem;
+    background: #53a5bd;
+    color: #050d10;
+    padding: 0.8rem 1.2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 99;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #53a5bd;
+}
+
+.scroll-top:hover {
+    background: #15607d;
+    transform: scale(1.1);
+    color: white;
+}
+
+/* подвал */
+footer {
+    margin-top: 3rem;
+    text-align: center;
+    font-size: 0.8rem;
+    border-top: 1px solid #53a5bd;
+    padding-top: 2rem;
+    color: #53a5bd;
+}
+
+/* адаптивность */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav {
+        justify-content: center;
+    }
+    .section-title {
+        font-size: 1.5rem;
+    }
+    .soundtrack {
+        flex-direction: column;
+        text-align: center;
+    }
+    .character-display-name {
+        font-size: 1.3rem;
+    }
+}
